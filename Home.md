@@ -132,6 +132,16 @@ Com base nos dados o background do jogo muda de cor.
 
 Ex: Nublado = o background fica acinzentado. 
 
+4. EXTRAS
+
+O Frontend do projeto foi feito em Typescript, com Vite + React. Para estilização optamos por usar o Tailwind.
+Além disso o programa comtempla os extras solicitados na documentação do trabalho, sendo eles:
+-Conexão com banco de dados (alocado em container via Docker).
+-Interface Gráfica
+-Injeção de Dependências
+-Frameworks sendo utilizados (Tanto no backend, quanto no frontend).
+
+
 4. CONCLUSÃO 
 
 Os padrões implementados atendem aos requisitos básicos de estrutura e princípios SOLID, de forma a deixar aberto a evoluir futuramente para algo mais robusto:  
