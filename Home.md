@@ -8,7 +8,7 @@ CURSO DE SISTEMAS DE INFORMAÇÃO
 
 RELATÓRIO TÉCNICO: ANÁLISE DE PADRÕES DE PROJETO IMPLEMENTADOS  
 
-Autor: João Pedro, Matheus Rocha 
+Equipe: João Pedro, Matheus Rocha 
 
 Data: [30/04/2025]  
 
